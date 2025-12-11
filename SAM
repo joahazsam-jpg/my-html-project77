@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Tools Assignment - GitHub Task</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+            padding: 40px;
+            text-align: center;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            width: 60%;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>AI Tools Assignment</h1>
+        <h2>GitHub Task</h2>
+        <p>This HTML file is created for the GitHub activity in the AI Tools practical.</p>
+        <p>Uploaded using a GitHub repository created as part of the assignment.</p>
+    </div>
+</body>
+</html>
